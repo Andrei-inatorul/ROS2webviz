@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme{
+    --color-nav: #FFC570;
+    --color-nav-glow: #740A03;
+
+    --color-dark: #242427;
+
+    --color-bp-darker: #2D3359;
+    --color-bp-dark: #405CB1;
+    --color-bp-medium: #98AEDD;
+    --color-bp-light: #E4EAF6;
+
+    --color-light: #EBF1E5;
+    --color-light-darker: #e1e8da;
+    --color-gri: #282828;
+
+}
+
+.space-mono-regular {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.space-mono-bold {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.space-mono-regular-italic {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.space-mono-bold-italic {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/*:root {*/
+/*  --primary-bg-color: #242427;*/
+/*  --nav: #1A1A1D;*/
+/*  --secondary-bg-color: #3B1C32;*/
+/*  --primary-fg-color: #6A1E55;*/
+/*  --secondary-fg-color: #A64D79;*/
+/*  --text: #DEDEDE;*/
+/*}*/
+
+/** {*/
+/*  margin: 0;*/
+/*  padding: 0;*/
+/*  font-family: ArialBlack, serif;*/
+/*  color: var(--text);*/
+/*}*/
+
+/*#root {*/
+/*  width: 100%;*/
+/*  height: 100%;*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  align-items: center;*/
+/*}*/
+
+/*html{*/
+/*  width: 100%;*/
+/*  height: 100%;*/
+/*}*/
+
+/*body{*/
+/*  background-color: var(--primary-bg-color);*/
+/*  display: flex;*/
+/*  flex-direction: column;*/
+/*  align-items: center;*/
+/*  width: 100%;*/
+/*  height: 100%;*/
+/*}*/
+
+/*.top-nav{*/
+/*  background-color: var(--nav);*/
+/*  margin: 10px;*/
+/*  position: fixed;*/
+/*  width: 95%;*/
+/*  height: 10%;*/
+/*  border-radius: 20px;*/
+/*  z-index: 1000;*/
+/*  display: inline-block;*/
+/*  text-align: center;*/
+/*}*/
+
